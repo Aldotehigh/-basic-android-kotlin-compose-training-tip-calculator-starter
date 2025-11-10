@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tip Time</string>
+    <string name="saludo">Hola</string>
+    <string name="calculate_tip">Calcular propina</string>
+    <string name="bill_amount">Importe de la cuenta</string>
+    <string name="tip_amount">Cantidad de Propina: %s</string>
+</resources>
